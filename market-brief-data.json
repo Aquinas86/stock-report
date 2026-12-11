@@ -1,6 +1,6 @@
 ﻿{
-    "updatedAt":  "2026-12-10 16:00:06 +09:00",
-    "targetBusinessDate":  "2026-12-09",
+    "updatedAt":  "2026-12-11 16:00:05 +09:00",
+    "targetBusinessDate":  "2026-12-10",
     "marketSource":  "Yahoo Finance",
     "newsSource":  "Google News RSS",
     "holidaySource":  "Nager.Date KR public holidays",
@@ -8,107 +8,113 @@
                      {
                          "label":  "S\u0026P 500",
                          "symbol":  "^GSPC",
-                         "price":  7258.07,
-                         "change":  0.99,
-                         "changePercent":  0.01,
+                         "price":  7046.57,
+                         "change":  -211.5,
+                         "changePercent":  -2.91,
                          "digits":  2,
-                         "asOf":  "2026-12-09",
+                         "asOf":  "2026-12-10",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "Nasdaq",
                          "symbol":  "^IXIC",
-                         "price":  24063.38,
-                         "change":  37.27,
-                         "changePercent":  0.16,
+                         "price":  23334.34,
+                         "change":  -729.04,
+                         "changePercent":  -3.03,
                          "digits":  2,
-                         "asOf":  "2026-12-09",
+                         "asOf":  "2026-12-10",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "Dow",
                          "symbol":  "^DJI",
-                         "price":  50735.17,
-                         "change":  -3.63,
-                         "changePercent":  -0.01,
+                         "price":  49148.59,
+                         "change":  -1586.58,
+                         "changePercent":  -3.13,
                          "digits":  2,
-                         "asOf":  "2026-12-09",
+                         "asOf":  "2026-12-10",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "SOX",
                          "symbol":  "^SOX",
-                         "price":  9228.14,
-                         "change":  294.32,
-                         "changePercent":  3.29,
+                         "price":  8794.95,
+                         "change":  -433.19,
+                         "changePercent":  -4.69,
                          "digits":  2,
-                         "asOf":  "2026-12-09",
+                         "asOf":  "2026-12-10",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "VIX",
                          "symbol":  "^VIX",
-                         "price":  20.73,
-                         "change":  -1.1,
-                         "changePercent":  -5.04,
+                         "price":  26.23,
+                         "change":  5.5,
+                         "changePercent":  26.53,
                          "digits":  2,
-                         "asOf":  "2026-12-09",
+                         "asOf":  "2026-12-10",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "USD/KRW",
                          "symbol":  "USDKRW=X",
-                         "price":  1319.8,
-                         "change":  2.5,
-                         "changePercent":  0.19,
+                         "price":  1328.1,
+                         "change":  11,
+                         "changePercent":  0.83,
                          "digits":  1,
-                         "asOf":  "2026-12-10",
+                         "asOf":  "2026-12-11",
                          "source":  "Yahoo Finance"
                      },
                      {
                          "label":  "WTI",
                          "symbol":  "CL=F",
-                         "price":  82.15,
-                         "change":  0.14,
-                         "changePercent":  0.17,
+                         "price":  79.09,
+                         "change":  -2.82,
+                         "changePercent":  -3.44,
                          "digits":  2,
-                         "asOf":  "2026-12-10",
+                         "asOf":  "2026-12-11",
                          "source":  "Yahoo Finance"
                      }
                  ],
     "signals":  [
                     {
                         "badge":  "US",
-                        "tone":  "watch",
+                        "tone":  "negative",
                         "title":  "Nasdaq trend check",
-                        "body":  "Nasdaq changed 0.16% in the latest session. This can affect growth, AI and semiconductor themes at the Korean open."
+                        "body":  "Nasdaq changed -3.03% in the latest session. This can affect growth, AI and semiconductor themes at the Korean open."
                     },
                     {
                         "badge":  "Semi",
-                        "tone":  "positive",
+                        "tone":  "negative",
                         "title":  "Philadelphia Semiconductor Index",
-                        "body":  "SOX changed 3.29% in the latest session. Korean semiconductor equipment, materials and HBM names are sensitive to this."
+                        "body":  "SOX changed -4.69% in the latest session. Korean semiconductor equipment, materials and HBM names are sensitive to this."
                     },
                     {
                         "badge":  "Risk",
                         "tone":  "negative",
                         "title":  "VIX risk appetite",
-                        "body":  "VIX is 20.73. Above 20 usually points to risk-off pressure; below 14 usually points to stronger risk appetite."
+                        "body":  "VIX is 26.23. Above 20 usually points to risk-off pressure; below 14 usually points to stronger risk appetite."
                     },
                     {
                         "badge":  "FX",
                         "tone":  "watch",
                         "title":  "USD/KRW direction",
-                        "body":  "USD/KRW changed 0.19% in the latest session. A stronger dollar can pressure foreign flows and import-cost-sensitive sectors."
+                        "body":  "USD/KRW changed 0.83% in the latest session. A stronger dollar can pressure foreign flows and import-cost-sensitive sectors."
                     },
                     {
                         "badge":  "Oil",
-                        "tone":  "watch",
+                        "tone":  "positive",
                         "title":  "WTI crude oil",
-                        "body":  "WTI changed 0.17% in the latest session. Check airlines, chemicals, refiners and logistics names."
+                        "body":  "WTI changed -3.44% in the latest session. Check airlines, chemicals, refiners and logistics names."
                     }
                 ],
     "news":  [
+                 {
+                     "title":  "U.S. Fed Raises Rates 0.25 Point Unanimously; Korea-U.S. Gap Widens to 1 Point - Seoul Economic Daily",
+                     "link":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3lscHJCRkNCWHNXTkd1MVZQYjZuaUhwWVg1TEdjaE9RSlZVOWpqQTZKUXhfWnN4Rkl5QWFNamRwaU0wQi1CRENqU3BkbFpjd2lPRmZhQU9Ub0NOYmduRUpMQjBOZGJqbnpzaF9pQ210TGVHRXVnYVNIYXo1RW9MbTREVEt4Z3l6M3NqcWg4a2pPVGt2QnFsTXBfMWg?oc=5",
+                     "source":  "Seoul Economic Daily",
+                     "published":  "2026-12-11 14:24"
+                 },
                  {
                      "title":  "KOSPI surges 3% intraday, reclaiming the 5,400 level…Semiconductor stocks \u0027strong\u0027 - 뉴스웍스",
                      "link":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kWEItZE1fczZoNnVmV0RlQlA0RC13ZHpnT29Ta1puQk12UUFONm1NTXdpRGRhWkFkZGgzUUs1NXEtM1hYYUExenBiTl9VWDRmc0V6RTZIZGh6Q3NsSU5HWGd0Y1BKZkozVEpXMQ?oc=5",
@@ -116,22 +122,10 @@
                      "published":  "2026-12-10 09:57"
                  },
                  {
-                     "title":  "도널드 트럼프 관세·AI 쇼크...코스피 요동 - 브레이크뉴스",
-                     "link":  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VQzhvMFRLbGVzLUtuV1ozWEYyOEdlSnBlQTRKQkdmeVlYb01yeVh5UEJCY2ZmOUlFTUhJV1g4eXVHYVZKT3ZNQQ?oc=5",
-                     "source":  "브레이크뉴스",
-                     "published":  "2026-12-06 08:48"
-                 },
-                 {
-                     "title":  "Won Breaks 1,320 Mark; Barclays Sees 1,230 by End-2027 - Seoul Economic Daily",
-                     "link":  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Zxa3Q2VHFKVXNiWC05eGg2X240elZfTk9lLXBWclVoQV9QQ3FDWHFZdnlPWTM2SnlvMTMzeko5YUxkckM4TkZDMjM4WXFiYW03Z3JMalpXR1VmUU50eV9SdUZiMlJkU2owMlNZaHZDVURUVU5hWmZXSWlJMGN0VXpqMFpsMFZpWno4Rmw0NXYxLVpBYlJwWA?oc=5",
+                     "title":  "Property Stocks Slip on U.S. Rate Hike as Hanwha REIT Drops 5% - Seoul Economic Daily",
+                     "link":  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3VGRDllZWU0VnZqcUUtbjVuU20zVzJCdkJpMGdiYmk5WFRDMC1MNm1Na0d6STk2bzJJYUhsTWdWTFFwM1VQRmFFRWExeWVpN0hzbFZUcklHcjI1U1gwVXZuQ29MWWVIU24xb1pTd09SSXE4TEE2cUQ3aGJpY0VjNHktQTVPZGg3Sm82SFJseGt2X1hOVW9ZVlhKOTVlRlNmanc?oc=5",
                      "source":  "Seoul Economic Daily",
-                     "published":  "2026-12-07 16:22"
-                 },
-                 {
-                     "title":  "Korean Financial Groups See Limited Stock Market Recovery, Further Won Strength - 알파경제",
-                     "link":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kYU5MS056MlF0TWYxZjhoeDhoVko0WW5rdnY0dUp4WVh2SnZtYTJ6blV3UkhiNEdobzVqSlI5WEgwTUkyM29UMXdNZFNQbW9nR2Z1TmFKei0takJjX09DZHZPak50c3NaV0xUMkF3?oc=5",
-                     "source":  "알파경제",
-                     "published":  "2026-11-20 17:00"
+                     "published":  "2026-12-11 07:00"
                  },
                  {
                      "title":  "The Two Faces of the Semiconductor Boom: Fueling Stock Market Volatility and Driving Housing Demand - 아시아경제",
@@ -140,22 +134,10 @@
                      "published":  "2026-09-11 16:00"
                  },
                  {
-                     "title":  "U.S. interest rate decision early tomorrow is certain to be a hike…Japanese stock market turns downward - 뉴스웍스",
-                     "link":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MjVfanJZSXd4NFZ3Y05nUzB5RkpyTjM3UEF5QkNISjRsUTZrRERKMEEzeVdoTlh1SlI5N2dYU1B4cjh5OThyQ3E2aGs1Z0FyTEd2TnptY0szQ2RCc1F1Y3o4U25jV3hXS0U4dw?oc=5",
-                     "source":  "뉴스웍스",
-                     "published":  "2026-12-09 18:36"
-                 },
-                 {
                      "title":  "AI and semiconductor stocks shed $1 trillion in market value over four days... Will the China-driven shock concentrate on Korea? - 경향신문",
                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bG40VXA3U1ZpanctWmg3V3FJeVpmNVlja2tlSTViOEJnMVU1WnM0c2N1Rl93cUxwb1hING1rX1FTV1lVNjFxaUtURlFDT3pJX1h1S3dkLVhieHltVmc?oc=5",
                      "source":  "경향신문",
                      "published":  "2026-10-16 16:00"
-                 },
-                 {
-                     "title":  "[Park Su-jin\u0027s Money Watch] Amid expectations that U.S. interest rates will remain unchanged, the KOSPI closes in the 6600 range - 뉴스워치",
-                     "link":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DWC0xZU13TERIRDRWeWd2VWEzeGdpaGtSZkdDZWRzczl6cmQ2OEJkZEtwOEFDcTF1VGprbEV0eFFadkFUWXQtMkpoeUo3Sk9JSm5JNTBDRXNlLVFObWJTX0JRSzNiWGVLQmc?oc=5",
-                     "source":  "뉴스워치",
-                     "published":  "2026-09-04 16:00"
                  },
                  {
                      "title":  "Korea stocks plunged. Are risky ETFs to blame? - Korea JoongAng Daily",
@@ -164,22 +146,40 @@
                      "published":  "2026-08-10 16:00"
                  },
                  {
+                     "title":  "South Korean Retail Investors Shift $7 Billion Into Bonds as Stock Market Slumps Nearly 30% - 알파경제",
+                     "link":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE45RWpmRjUzVW9FQmpPM0JDUHVZMmFhaW1ZOGh1V0xkck16Umw2N3pyRXJUcjB0VFJnTHJHazhWc3pXdC16SmhFaDU4LWk2WjF3TXMwVWlRaTZSUFQtc1hscHU0dE9GWFNyU0MzTlh3?oc=5",
+                     "source":  "알파경제",
+                     "published":  "2026-10-14 16:00"
+                 },
+                 {
                      "title":  "South Korea’s Stock Market Plunges as President Lee Marks 500 Days in Office - 최보식의언론",
                      "link":  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LZ1B0clhRelR5LWhNVWJaZElwM0Q1aHlLaXpORGoxZVQwT3ZiRWRzNFdKQzJXZ2pteGpSRjJXZUhxMjRRZG5rV05ZaFIyMkhZVUk3X0RYdFJqWDJPQmljN0ZrMm7SAWhBVV95cUxOaWxMdUgyMFBRN1JtRVEyWE92SzVZV0FyclpPb0ktWG9welVOMHkyalQ3aWRzWDZ4cV9Rd2h2enBxanM1cnQ4cGxMWDlVUzIxaFJlczBQN1ZRR1VFem5RazBzTUNBa193bA?oc=5",
                      "source":  "최보식의언론",
                      "published":  "2026-10-17 16:00"
                  },
                  {
-                     "title":  "Korean Retail Investors Return to U.S. Stocks as Won Weakens Against Dollar - 알파경제",
-                     "link":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE90OTZ6N0hneG9jTi12N01sOEFxZUd0enZLMEpvQUVzX19jYUkydEU5MnpQbXRpb0t4Q01XSlNDVE9YNlhNUUtjanVnRFVZbWNRRmJ0bGxpYVFxS1Y3NXowWkFMQzRvRXlHWENIald3?oc=5",
-                     "source":  "알파경제",
-                     "published":  "2026-09-22 16:00"
+                     "title":  "[Park Su-jin\u0027s Money Watch] Amid expectations that U.S. interest rates will remain unchanged, the KOSPI closes in the 6600 range - 뉴스워치",
+                     "link":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DWC0xZU13TERIRDRWeWd2VWEzeGdpaGtSZkdDZWRzczl6cmQ2OEJkZEtwOEFDcTF1VGprbEV0eFFadkFUWXQtMkpoeUo3Sk9JSm5JNTBDRXNlLVFObWJTX0JRSzNiWGVLQmc?oc=5",
+                     "source":  "뉴스워치",
+                     "published":  "2026-09-04 16:00"
                  },
                  {
-                     "title":  "“Could it rise again in August?”···With the Bank of Korea tightening the reins, is the curtain rising again on the era of ‘high-interest deposits’? - 경향신문",
-                     "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsT3BDc3hqWFhXZjQ4aEdHbEdCYW9Pc1J3MDRLeHRHbWNRMFhKNEJYZmR5X3pMV0hzMGVBMXg1a3VINTg3MDA4b05NVzR6UjVHQ1hwd2FmVFA1ajktemc?oc=5",
-                     "source":  "경향신문",
-                     "published":  "2026-07-17 16:00"
+                     "title":  "트럼프 발언 속 코스피 5500선 복귀… 고유가·레버리지 진통 속 길목 찾기 - 브레이크뉴스",
+                     "link":  "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtYlF2SWhmWXR4UGdTXzE3Z09OQU5oV0FCb00yUnVjSllnUndLdmZKaHVob0FxMWpHNkVELTRYRnphMHRPdUFyVw?oc=5",
+                     "source":  "브레이크뉴스",
+                     "published":  "2026-10-25 07:10"
+                 },
+                 {
+                     "title":  "Korea Readies Stock Stabilization Fund as Market Volatility Grows - Seoul Economic Daily",
+                     "link":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXY4VHRPY1AxTWhTMkVTd0cyZjNYUzJvRzE2bkM0cTJNRVl1S1VERDlNZGRWd1lVVHNpc0p2SnFuQlZOQ041UzBlcDBtRmxBMUV6V2ZhQ2xJMVBwdFMyLTg4NlFjeUE3WHRXNm9vZTkyUW9ubEtXM0pZQ3ZEbFBjUTlweXM0WnZHb1UtalY0N1gzVGh2MzRzczAzWUtzUFMwMFVB?oc=5",
+                     "source":  "Seoul Economic Daily",
+                     "published":  "2026-12-10 10:56"
+                 },
+                 {
+                     "title":  "Policy failure is behind roller coaster market (KOR) - Korea JoongAng Daily",
+                     "link":  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1FZUHVCNF9seC1RalRRbGVIT2YxcTNXWUpMOEk4WXdmMDR5UldIWVpxMkdTN2l0Yk5NOGRiQ2R4RWlyRVpubTZCMWNPcFg1RmthWkNfVF90Y3V6a3FoNFQ5Y1ZLOVlDeVRzTWhTQ1pSZHlQbVN1ZFNoRnZVSUt5X1o4QWxMblVBM2l4V05OUnBnV2JZUDV3dl9XclJNWlBzV3hCcVdfTEhyU181VEE?oc=5",
+                     "source":  "Korea JoongAng Daily",
+                     "published":  "2026-07-29 16:00"
                  }
              ]
 }
